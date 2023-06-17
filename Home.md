@@ -15,4 +15,4 @@ Welkom bij de shoesight wiki!
 🗺 Vind je weg door deze applicatie:
 
 * [🖥 Code](https://github.com/finnvb/shoesight)
-* [⚠️ Issues](https://github.com/finnvb/shoesight/issues)
+* [⚠️ Issues](https://github.com/boudewijnbout/shoesight/issues)
